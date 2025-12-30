@@ -1,0 +1,24 @@
+I've now added a plan for a **starter Python bot** to your Manitoba Event Tracker document. The starter bot will:
+
+* Scrape Travel Manitoba events daily
+* Add or update events in the Airtable base
+* Check tracked events for applications opening
+* Monitor upcoming deadlines and send notifications
+* Be configured to send daily email summaries
+
+Files & structure for the bot:
+
+```
+bot/
+├── discover_events.py          # Scrapes Travel Manitoba events
+├── check_applications.py      # Monitors applications open
+├── check_deadlines.py         # Sends reminders for upcoming deadlines
+├── utils.py                   # Airtable API & notifications helper functions
+└── requirements.txt           # Python dependencies
+```
+
+* Ready to run with **GitHub Actions** on a daily schedule
+* Easy to extend later for Facebook, blogs, and other sources
+* Supports pow-wow, festivals, fairs, and other vendor events
+
+
